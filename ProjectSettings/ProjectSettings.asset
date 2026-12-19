@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 28
+  productGUID: 00000000000000000000000000000000
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: Aero Dream Studio
+  productName: Aero Dream
+  defaultCursor: {fileID: 0}
+  m_SplashScreenBackgroundColor: {r: 0.1, g: 0.55, b: 0.7, a: 1}
+  scriptingBackend:
+    Android: 0
+  activeInputHandler: 0
+  apiCompatibilityLevelPerPlatform: {}
+  scriptingRuntimeVersion: 1
+  gcIncremental: 1
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  resizableWindow: 1
+  runInBackground: 1
+  visibleInBackground: 0
+  usePlayerLog: 1
+  allowFullscreenSwitch: 1
+  fullscreenMode: 3
+  m_ActiveColorSpace: 0
+  m_SupportedAspectRatios:
+    4:3: 1
+    5:4: 1
+    16:10: 1
+    16:9: 1
+    Others: 1
